@@ -1,0 +1,6 @@
+{
+  "name": "SAMSUNG — LIFE, IN SYNC.",
+  "description": "Personalised Samsung ecosystem discovery, compatibility verification, and Life Setup Blueprint planner. Independent concept experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
